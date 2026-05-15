@@ -1,0 +1,322 @@
+/* pokomo.css — Structure & Layout */
+
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Press Start 2P', monospace;
+}
+
+/* ══════════════════════════════════════════════════════
+   OUTER WRAPPER
+══════════════════════════════════════════════════════ */
+#container {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    width: 700px;
+    min-height: 460px;
+    border-radius: 24px 24px 20px 20px;
+    overflow: hidden;
+    position: relative;
+}
+
+/* ══════════════════════════════════════════════════════
+   LEFT HALF — #pokerdexOne
+══════════════════════════════════════════════════════ */
+#pokerdexOne {
+    display: flex;
+    flex-direction: column;
+    width: 330px;
+    flex-shrink: 0;
+}
+
+/* ── Top panel ──────────────────────────────────── */
+#top {
+    display: flex;
+    flex-direction: column;
+    padding: 16px 16px 12px;
+    gap: 10px;
+    flex: 1;
+}
+
+/* Row 1: big circle button + small coloured dots */
+#topSquare {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+}
+
+#buttonWhite {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+#buttonBlue {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+}
+
+#topSquareTwo {
+    display: flex;
+    flex-direction: row;
+    gap: 7px;
+    align-items: center;
+}
+
+#buttonRed,
+#buttonGreen,
+#buttonYellow {
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+}
+
+/* Screen housing */
+#screen {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 12px 12px;
+    gap: 6px;
+    border-radius: 10px;
+    flex: 1;
+}
+
+#buttonRedScreen {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+}
+
+#barOne,
+#barTwo {
+    height: 5px;
+    border-radius: 3px;
+}
+
+#barOne { width: 50px; }
+#barTwo { width: 32px; }
+
+/* The actual display */
+#screenTwo {
+    width: 186px;
+    height: 168px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-width: 8px;
+    border-style: solid;
+    overflow: hidden;
+    align-self: center;
+    margin-top: 6px;
+}
+
+#pokemonImg {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* ── Bottom panel ────────────────────────────────── */
+#bottom {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 18px 18px;
+    position: relative;
+    min-height: 130px;
+}
+
+/* Left side: large round button */
+#buttonBlueTwo {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    align-self: center;
+}
+
+/* D-pad — centred absolutely */
+#dpadHorizontal,
+#dpadVertical {
+    position: absolute;
+    border-radius: 4px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+#dpadHorizontal {
+    width: 90px;
+    height: 30px;
+    top: 50%;
+    margin-top: -15px;
+}
+
+#dpadVertical {
+    width: 30px;
+    height: 90px;
+    top: 50%;
+    margin-top: -45px;
+}
+
+/* Right side column: small bar buttons + yellow pill */
+#buttonYellowTwo,
+#select,
+#start {
+    flex-shrink: 0;
+}
+
+#select {
+    width: 36px;
+    height: 11px;
+    border-radius: 6px;
+}
+
+#start {
+    width: 36px;
+    height: 11px;
+    border-radius: 6px;
+}
+
+/* Yellow wide pill sits at the bottom-left area under the blue button */
+#buttonYellowTwo {
+    width: 96px;
+    height: 26px;
+    border-radius: 13px;
+    position: absolute;
+    bottom: 18px;
+    left: 18px;
+}
+
+/* ══════════════════════════════════════════════════════
+   HINGE
+══════════════════════════════════════════════════════ */
+#hinge {
+    width: 16px;
+    flex-shrink: 0;
+    align-self: stretch;
+}
+
+/* ══════════════════════════════════════════════════════
+   RIGHT HALF — #pokedexTwo + sections
+══════════════════════════════════════════════════════ */
+#pokedexTwo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 14px 14px 10px;
+    flex: 1;
+}
+
+#pokedexTwo #topSquare {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+#hidden {
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+}
+
+/* ── Search bar ─────────────────────────────────── */
+#searchBar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+#searchName {
+    flex: 1;
+    padding: 9px 11px;
+    border-radius: 6px 0 0 6px;
+    border: none;
+    outline: none;
+    font-size: 10px;
+    font-family: inherit;
+}
+
+#searchBar button {
+    padding: 9px 12px;
+    border: none;
+    border-radius: 0 6px 6px 0;
+    cursor: pointer;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+/* ── Section Two — 4×2 grid ─────────────────────── */
+#sectionTwo {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 4px;
+}
+
+.squares {
+    aspect-ratio: 1;
+    border-radius: 3px;
+}
+
+/* ── Section Three ──────────────────────────────── */
+#sectionThree {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#twoSquares {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+
+.two {
+    width: 46px;
+    height: 22px;
+    border-radius: 3px;
+}
+
+#bottomYellowBtn {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+}
+
+/* ── Section Four — two dark bars ───────────────── */
+#sectionFour {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    padding-bottom: 8px;
+}
+
+.buttonTwo {
+    flex: 1;
+    height: 18px;
+    border-radius: 3px;
+}

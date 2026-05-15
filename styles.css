@@ -1,0 +1,168 @@
+/* styles.css — Colors, Decoration & Visual Polish */
+
+/* ── Page ─────────────────────────────────────────── */
+body {
+    background-color: #f5e6a3;   /* warm yellow from screenshot */
+}
+
+/* ══════════════════════════════════════════════════════
+   CONTAINER shadow / border
+══════════════════════════════════════════════════════ */
+#container {
+    box-shadow:
+        0 8px 0 #8b0000,          /* thick bottom shadow for depth */
+        0 12px 30px rgba(0,0,0,0.35);
+}
+
+/* ══════════════════════════════════════════════════════
+   LEFT HALF — solid Pokédex red
+══════════════════════════════════════════════════════ */
+#pokerdexOne {
+    background-color: #cc1111;
+}
+
+/* Top panel — slightly brighter red */
+#top {
+    background-color: #cc1111;
+}
+
+/* Big circular button */
+#buttonWhite {
+    background-color: #ffffff;
+    box-shadow: 0 2px 0 #bbb, inset 0 1px 3px rgba(0,0,0,0.15);
+}
+
+#buttonBlue {
+    background-color: #2979d4;
+    box-shadow: inset 0 2px 4px rgba(0,0,50,0.35);
+}
+
+/* Three small indicator dots */
+#buttonRed    { background-color: #ff3333; }
+#buttonGreen  { background-color: #44cc44; }
+#buttonYellow { background-color: #ffcc00; }
+
+/* Screen housing — darker red recess */
+#screen {
+    background-color: #aa0c0c;
+}
+
+#buttonRedScreen { background-color: #ff4444; }
+#barOne { background-color: #881010; }
+#barTwo { background-color: #881010; }
+
+/* Display window — white screen when no image loaded */
+#screenTwo {
+    background-color: #e8e8e8;
+    border-color: #555555;
+    box-shadow: inset 0 2px 8px rgba(0,0,0,0.45);
+}
+
+/* Bottom panel */
+#bottom {
+    background-color: #cc1111;
+    border-top: 3px solid #aa0c0c;
+}
+
+/* Large blue button (bottom-left) */
+#buttonBlueTwo {
+    background-color: #2979d4;
+    box-shadow: 0 3px 0 #1a4f99, inset 0 1px 3px rgba(255,255,255,0.2);
+}
+
+/* D-pad cross */
+#dpadHorizontal,
+#dpadVertical {
+    background-color: #1a1a1a;
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.6);
+}
+
+/* Small select / start bars — in screenshot they look like:
+   green pill then orange/brown pill */
+#select {
+    background-color: #44bb44;
+    box-shadow: inset 0 1px 2px rgba(0,0,0,0.3);
+}
+
+#start {
+    background-color: #cc6622;
+    box-shadow: inset 0 1px 2px rgba(0,0,0,0.3);
+}
+
+/* Yellow wide pill */
+#buttonYellowTwo {
+    background-color: #ffcc00;
+    box-shadow: 0 3px 0 #aa8800, inset 0 1px 2px rgba(255,255,255,0.25);
+}
+
+/* ══════════════════════════════════════════════════════
+   HINGE
+══════════════════════════════════════════════════════ */
+#hinge {
+    background-color: #b00e0e;
+    border-left: 1px solid #881010;
+    border-right: 1px solid #881010;
+}
+
+/* ══════════════════════════════════════════════════════
+   RIGHT HALF
+══════════════════════════════════════════════════════ */
+#pokedexTwo {
+    background-color: #cc1111;
+}
+
+#hidden {
+    background-color: #ff4444;
+}
+
+/* ── Search bar ─────────────────────────────────── */
+#searchName {
+    background-color: #f5f5f0;
+    color: #222222;
+}
+
+#searchName::placeholder {
+    color: #999988;
+    font-size: 9px;
+}
+
+#searchName:focus {
+    background-color: #ffffff;
+}
+
+#searchBar button {
+    background-color: #333333;
+    color: #ffffff;
+}
+
+#searchBar button:hover {
+    background-color: #2979d4;
+}
+
+/* ── Section Two — cyan/teal squares matching screenshot ── */
+#sectionTwo {
+    /* no extra bg needed; squares fill the space */
+}
+
+.squares {
+    background-color: #55dddd;     /* cyan from screenshot */
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.4),
+                0 1px 0 rgba(0,0,0,0.2);
+}
+
+/* ── Section Three ──────────────────────────────── */
+.two {
+    background-color: #e8e8e8;   /* light grey squares in screenshot */
+    box-shadow: inset 0 1px 2px rgba(0,0,0,0.2);
+}
+
+#bottomYellowBtn {
+    background-color: #ffcc00;
+    box-shadow: 0 3px 0 #aa8800, inset 0 1px 2px rgba(255,255,255,0.3);
+}
+
+/* ── Section Four — dark bars ───────────────────── */
+.buttonTwo {
+    background-color: #1a1a1a;
+    box-shadow: inset 0 1px 2px rgba(0,0,0,0.5);
+}
